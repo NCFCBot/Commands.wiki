@@ -157,7 +157,7 @@ Images
 |!karinlaugh | | ![](http://i.imgur.com/fSkcPtU.gif) |
 |!gl | | ![](https://49.media.tumblr.com/ae34d3df51edc011da51ed7c1e26aefe/tumblr_o0g034ge1B1sa07uto1_540.gif) |
 |!grouphug | | ![](http://i.imgur.com/pXkmo4h.gif) |
-|!dance | | ![](http://2new3.fjcdn.com/reaction_gifs/Since+when+was+keemstar+a+vegan+_00e2a958982ff5fa629af00cd5f944fb.gif) |
+|!dance | | ![] (http://i.imgur.com/B03QOLy.gif) |
 |!bullshit | | ![](http://i.imgur.com/B2acuLy.gif) |
 |!guilty | | ![](http://66.media.tumblr.com/7d613b6ca2d5dad3748f20c924ab1779/tumblr_inline_nlghh1foGJ1swlxsk.gif) |
 |!noregret | | ![](http://i.imgur.com/MKwNdPd.gif) |
