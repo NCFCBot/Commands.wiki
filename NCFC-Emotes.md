@@ -1,7 +1,7 @@
 Emotes:
 =========
 
-Emotes
+Emotes - Must be using RCS -> https://rcs.radiant.dj/
 ------
 
 |Emote | Arguments |  Pic/gif |
