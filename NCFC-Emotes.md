@@ -4,11 +4,17 @@ Commands:
 Emotes
 ------
 
-|Command | Arguments |  Description |
+|Emotes | Picture/gif |
 |:------:|:---------:|:--------------------------------------:|
-|:hurr: | | ![]() |
-|:: | | ![]() |
-|:: | | ![]() |
+|:hurr: | | ![](http://i.imgur.com/4TJeqYX.png) |
+|:hamster1: | | ![](http://i.imgur.com/6UR1FPB.gif) |
+|:lsd: | | ![](http://i.imgur.com/cXogW0z.gif) |
+|:nekopraise: | | ![](http://i.imgur.com/fEudb2B.gif) |
+|:nekospin: | | ![](http://i.imgur.com/pZQ5mR8.gif) |
+|:nekoroll: | | ![](http://i.imgur.com/9557l1e.gif) |
+|:catyawn: | | ![](http://i.imgur.com/y9JmMSw.gif) |
+|:bearlove: | | ![](http://i.imgur.com/BWGs1F5.gif) |
+|:NCFC: | | ![](http://i.imgur.com/15EqgCq.jpg) |
 |:: | | ![]() |
 |:: | | ![]() |
 |:: | | ![]() |
