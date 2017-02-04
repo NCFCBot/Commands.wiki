@@ -5,7 +5,7 @@ Emotes
 ------
 
 |Emote | Pic/gif |
-|:------:|:---------:|:--------------------------------------:|
+|:------:|:--------------------------------------:|
 |:hurr: | | ![](http://i.imgur.com/4TJeqYX.png) |
 |:hamster1: | | ![](http://i.imgur.com/6UR1FPB.gif) |
 |:lsd: | | ![](http://i.imgur.com/cXogW0z.gif) |
