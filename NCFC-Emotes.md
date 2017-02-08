@@ -24,7 +24,7 @@ Emotes - Must be using RCS -> https://rcs.radiant.dj/
 |:ow: | | ![](http://i.imgur.com/NNModZl.png) |
 |:rs: | | ![](http://i.imgur.com/a07fMc1.png) |
 |:osu: | | ![](http://i.imgur.com/qS0GM3G.png) |
-|:warframe: | | ![](http://i.imgur.com/WvvMhtO.png) |
+|:wf: | | ![](http://i.imgur.com/WvvMhtO.png) |
 |:: | | ![]() |
 |:: | | ![]() |
 |:: | | ![]() |
