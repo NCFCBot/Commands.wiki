@@ -23,4 +23,9 @@ Emotes - Must be using RCS -> https://rcs.radiant.dj/
 |:wowarships: | | ![](http://i.imgur.com/XaJ1rZs.png) |
 |:ow: | | ![](http://i.imgur.com/NNModZl.png) |
 |:rs: | | ![](http://i.imgur.com/a07fMc1.png) |
+|:osu: | | ![](http://i.imgur.com/qS0GM3G.png) |
 |:: | | ![]() |
+|:: | | ![]() |
+|:: | | ![]() |
+|:: | | ![]() |
+
