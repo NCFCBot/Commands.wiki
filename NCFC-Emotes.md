@@ -17,6 +17,10 @@ Emotes - Must be using RCS -> https://rcs.radiant.dj/
 |:catyawn: | | ![](http://i.imgur.com/y9JmMSw.gif) |
 |:bearlove: | | ![](http://i.imgur.com/BWGs1F5.gif) |
 |:ncfc: | | ![](http://i.imgur.com/LK80wvu.png) |
-|:: | | ![]() |
-|:: | | ![]() |
+|:league: | | ![](http://i.imgur.com/5OwqQCZ.png) |
+|:wowarcraft: | | ![](http://i.imgur.com/J7v5sju.png) |
+|:wotanks: | | ![](http://i.imgur.com/KnvZpmr.png) |
+|:wowarships: | | ![](http://i.imgur.com/XaJ1rZs.png) |
+|:ow: | | ![](http://i.imgur.com/NNModZl.png) |
+|:rs: | | ![](http://i.imgur.com/a07fMc1.png) |
 |:: | | ![]() |
