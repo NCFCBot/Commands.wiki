@@ -223,5 +223,5 @@ Images
 |!p | | ![](http://i.imgur.com/MARHIif.gif) |
 |!fitemeh | | ![](http://i.imgur.com/HvYicVT.gif) |
 |!wootwoot | | ![](http://i.imgur.com/Z2YhHih.gif) |
-|! | | ![]() |
-|! | | ![]() |
+|!kermit | | ![](http://i.imgur.com/aq79fje.gif) |
+|!nom | | ![](http://i.imgur.com/5TwOTbT.gif) |
