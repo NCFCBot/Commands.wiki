@@ -75,7 +75,7 @@ Bouncer
 |!sessionstats | | display stats for the current session |
 |!skip | (reason) | skips the dj using smartskip. actions such as locking and moving user depends on various factors (the position the dj is moved to can be set with !skippos) |
 |!status | | display the bot's status and some settings |
-|!swap | @user | Swaps your positions with the user mentioned.|
+|!swap | @user | Swaps your position with the user mentioned.|
 |!timeguard | | toggle the timeguard |
 |!togglebl | | toggle the blacklist |
 |!togglemotd | | toggle the motd |
