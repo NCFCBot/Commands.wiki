@@ -156,7 +156,7 @@ Images
 |!karinlaugh | | ![](http://i.imgur.com/fSkcPtU.gif) |
 |!gl | | ![](http://i.imgur.com/exqhlnt.gif) |
 |!grouphug | | ![](http://i.imgur.com/pXkmo4h.gif) |
-|!dance | | ![] (http://i.imgur.com/B03QOLy.gif) |
+|!dance | | ![](http://i.imgur.com/B03QOLy.gif) |
 |!dance2 | | ![](http://i.imgur.com/NupY4C6.gif) |
 |!dance3 | | ![](http://i.imgur.com/sB8jVPs.gif) |
 |!breakdance | | ![](http://i.imgur.com/3KKPZyM.gif) |
