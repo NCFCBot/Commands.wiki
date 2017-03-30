@@ -3,7 +3,7 @@ Commands:
 
 X specifies a number  
 Arguments between ( ) are optional
-
+All commands can use be used as RCS emotes, some may be different names, check Arguments field below.
 
 Manager
 -------
@@ -124,7 +124,7 @@ Images
 |!plot | | ![](http://i.imgur.com/sRj7EQV.gif) |
 |!catplot | | ![](http://i.imgur.com/yaP9mYs.png) |
 |!realplot | | ![](http://i.imgur.com/mCDQPAa.gif) |
-|!rektt | | ![](http://i.imgur.com/RbRpmy1.gif) |
+|!rekt | :rektt: | ![](http://i.imgur.com/RbRpmy1.gif) |
 |!banhammer1 | | ![](http://i.imgur.com/O3DHIA5.gif) |
 |!banhammer2 | | ![](http://i.imgur.com/E0IYC2A.gif) |
 |!rock | | ![](http://i.imgur.com/3kAbD3q.gif) |
