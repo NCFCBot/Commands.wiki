@@ -9,7 +9,7 @@ All commands can use be used as RCS emotes, some may be different names, check A
 Manager
 -------
 
-|Command | RCS |  Description |
+|Command | Arguments |  Description |
 |:------:|:---------:|:--------------------------------------:|
 |!afklimit | X | sets the maximum afk time |
 |!botname | (botname) | change the default bot name |
@@ -119,14 +119,14 @@ User
 Images
 ------
 
-|Command | Arguments |  Description |
+|Command | RCS |  Description |
 |:------:|:---------:|:--------------------------------------:|
 |!loli | | ![](http://i.imgur.com/VSSzuMn.png) |
 |!plot | | ![](http://i.imgur.com/sRj7EQV.gif) |
 |!catplot | | ![](http://i.imgur.com/yaP9mYs.png) |
 |!realplot | | ![](http://i.imgur.com/mCDQPAa.gif) |
 |!rekt |:rektt: | ![](http://i.imgur.com/RbRpmy1.gif) |
-|!banhammer1 | | ![](http://i.imgur.com/O3DHIA5.gif) |
+|!banhammer |:banhammer1: | ![](http://i.imgur.com/O3DHIA5.gif) |
 |!banhammer2 | | ![](http://i.imgur.com/E0IYC2A.gif) |
 |!rock | | ![](http://i.imgur.com/3kAbD3q.gif) |
 |!ritzies | | ![](http://i.imgur.com/CBgAilX.gif) |
@@ -146,13 +146,13 @@ Images
 |!justice | | ![](http://i.imgur.com/hoZnxKI.jpg) |
 |!wakeup | | ![](http://i.imgur.com/0oeJqNR.gif) |
 |!neko | | ![](http://i.imgur.com/sTcVFrV.gif) |
-|!kawaiii | | ![](http://i.imgur.com/uz4p5bm.gif) |
+|!kawaii |:kawaiii: | ![](http://i.imgur.com/uz4p5bm.gif) |
 |!pika | | ![](http://i.imgur.com/TiceXg0.gif) |
 |!feels | | ![](http://i.imgur.com/memB7Kh.gif) |
 |!fail | | ![](http://i.imgur.com/rb2a29R.gif) |
 |!godlyfp | | ![](http://i.imgur.com/E0LTRn6.jpg) |
 |!impliedfp | | ![](http://i.imgur.com/I9ax08K.jpg) |
-|!partyy | | ![](http://i.imgur.com/oW5q1FW.gif) |
+|!party |:party: | ![](http://i.imgur.com/oW5q1FW.gif) |
 |!profanity | | ![](http://i.imgur.com/sM6NeST.png) |
 |!karinlaugh | | ![](http://i.imgur.com/fSkcPtU.gif) |
 |!gl | | ![](http://i.imgur.com/exqhlnt.gif) |
@@ -168,7 +168,7 @@ Images
 |!brablaugh | | ![](http://i.imgur.com/BriNP.gif) |
 |!headpats | | ![](http://i.imgur.com/y0c7ZFK.gif) |
 |!evillaugh | | ![](http://i.imgur.com/55dgOs8.gif) |
-|!blush1 | | ![](http://i.imgur.com/FW3CIt2.gif) |
+|!blush |:blush1: | ![](http://i.imgur.com/FW3CIt2.gif) |
 |!tableflip1 | | ![](http://i.imgur.com/ayAyZ6v.gif) |
 |!bye | | ![](http://i.imgur.com/Fcu6wNu.gif) |
 |!cute | | ![](http://i.imgur.com/0hvcXXS.gif) |
@@ -177,7 +177,7 @@ Images
 |!cutebite | | ![](http://i.imgur.com/StdjfTm.gif) |
 |!gm | | ![](http://i.imgur.com/HI2Y36f.gif) |
 |!gm2 | | ![](http://i.imgur.com/wm7RiVZ.gif) |
-|!hypenotoad | | ![](http://i.imgur.com/y1iuZXt.gif) |
+|!hypnotoad |:hypenotoad: | ![](http://i.imgur.com/y1iuZXt.gif) |
 |!stressed | | ![](http://i.imgur.com/o8MA99v.gif) |
 |!cri | | ![](http://i.imgur.com/lpAuCIC.gif) |
 |!cri1 | | ![](http://i.imgur.com/h44VUV1.gif) |
@@ -189,7 +189,7 @@ Images
 |!senpaishark | | ![](http://i.imgur.com/8hGxUuI.png) |
 |!complaint | | ![](http://i.imgur.com/eNURAHh.gif) |
 |!inso | | ![](http://i.imgur.com/CXaoy2K.gif) |
-|!coffee1 | | ![](http://i.imgur.com/vMLdtuj.jpg) |
+|!coffee |:coffee1: | ![](http://i.imgur.com/vMLdtuj.jpg) |
 |!dodge | | ![](http://i.imgur.com/6V2wE6E.png) |
 |!owo | | ![](http://i.imgur.com/c6c5BrX.png) |
 |!leekspin | | ![](http://i.imgur.com/reQrFCi.gif) |
@@ -198,14 +198,14 @@ Images
 |!ragequit | | ![](http://i.imgur.com/mplVe0x.gif) |
 |!senpai | | ![](http://i.imgur.com/ov5FstZ.png) |
 |!rem | | ![](http://i.imgur.com/kP784mP.gif) |
-|!innocent1 | | ![](http://i.imgur.com/zvpc1gs.jpg) |
+|!innocent |:innocent1: | ![](http://i.imgur.com/zvpc1gs.jpg) |
 |!ship | | ![](http://i.imgur.com/6q599ys.gif) |
 |!hailkirito | | ![](http://i.imgur.com/N5BHz3J.jpg) |
 |!hailkirito2 | | ![](http://i.imgur.com/H6nc2vo.jpg) |
 |!stayawake | | ![](http://i.imgur.com/w9mnSyZ.gif) |
 |!fyes | | ![](http://i.imgur.com/wdRjRjP.png) |
 |!youdied | | ![](http://i.imgur.com/rvOdP49.gif) |
-|!wut | | ![](http://i.imgur.com/qxPfGsP.png) |
+|!wat |:wut: | ![](http://i.imgur.com/qxPfGsP.png) |
 |!loliworship | | ![](http://i.imgur.com/B5OV736.gif) |
 |!feels2 | | ![](http://i.imgur.com/WkCjC1y.gif) |
 |!imgod | | ![](http://i.imgur.com/FihmOGd.gif) |
@@ -219,10 +219,10 @@ Images
 |!busted | | ![](http://i.imgur.com/4qLQ2mI.png) |
 |!denied | | ![](http://i.imgur.com/BjFvdII.gif) |
 |!eating | | ![](http://i.imgur.com/X2kjYzt.gif) |
-|!facepalm1 | | ![](http://i.imgur.com/JeVKYN1.gif) |
+|!facepalm: |:facepalm1: | ![](http://i.imgur.com/JeVKYN1.gif) |
 |!authoritah | | ![](http://i.imgur.com/vRVAtjX.gif) |
 |!wolfysong | | ![](http://i.imgur.com/fufXpPk.png) |
-|!iamback | | ![](http://i.imgur.com/p12I1Af.gif) |
+|!back |:iamback: | ![](http://i.imgur.com/p12I1Af.gif) |
 |!p | | ![](http://i.imgur.com/MARHIif.gif) |
 |!fitemeh | | ![](http://i.imgur.com/HvYicVT.gif) |
 |!wootwoot | | ![](http://i.imgur.com/Z2YhHih.gif) |
