@@ -4,8 +4,6 @@ Commands:
 X specifies a number  
 Arguments between ( ) are optional
 
-All commands can use be used as RCS emotes, some may be different names, check Arguments field below.
-
 Manager
 -------
 
@@ -115,6 +113,10 @@ User
 |!youtube | | links to the room's youtube page (if set in the settings) |
 |!woof | | Bot woofs back at you (or yells at Shado ;D) |
 |!meow | | Bot meows back |
+
+All commands can use be used as RCS emotes, some may be different names, check RCS field below.
+
+If the RCS field is blank, the name is the same as the command.
 
 Images
 ------
