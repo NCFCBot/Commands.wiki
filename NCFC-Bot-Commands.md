@@ -3,6 +3,7 @@ Commands:
 
 X specifies a number  
 Arguments between ( ) are optional
+
 All commands can use be used as RCS emotes, some may be different names, check Arguments field below.
 
 Manager
