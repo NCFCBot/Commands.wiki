@@ -16,7 +16,6 @@ Emotes - Must be using RCS -> https://rcs.radiant.dj/
 |:nekoroll: | | ![](http://i.imgur.com/9557l1e.gif) |
 |:catyawn: | | ![](http://i.imgur.com/y9JmMSw.gif) |
 |:bearlove: | | ![](http://i.imgur.com/BWGs1F5.gif) |
-|:ncfc: | | ![](http://i.imgur.com/LK80wvu.png) |
 |:league: | | ![](http://i.imgur.com/5OwqQCZ.png) |
 |:wowarcraft: | | ![](http://i.imgur.com/J7v5sju.png) |
 |:wotanks: | | ![](http://i.imgur.com/KnvZpmr.png) |
@@ -26,6 +25,5 @@ Emotes - Must be using RCS -> https://rcs.radiant.dj/
 |:osu: | | ![](http://i.imgur.com/qS0GM3G.png) |
 |:wf: | | ![](http://i.imgur.com/WvvMhtO.png) |
 |:eat: | | ![](http://i.imgur.com/RprDWJX.gif) |
-|:remram: | | ![](http://i.imgur.com/fcpxU8B.gif) |
 |:: | | ![]() |
 
