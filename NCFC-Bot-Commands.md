@@ -9,7 +9,7 @@ All commands can use be used as RCS emotes, some may be different names, check A
 Manager
 -------
 
-|Command | Arguments |  Description |
+|Command | RCS |  Description |
 |:------:|:---------:|:--------------------------------------:|
 |!afklimit | X | sets the maximum afk time |
 |!botname | (botname) | change the default bot name |
