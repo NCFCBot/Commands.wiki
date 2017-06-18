@@ -6,7 +6,7 @@ Emotes - Must be using RCS -> https://rcs.radiant.dj/
 
 |Emote | Arguments |  Pic/gif |
 |:------:|:---------:|:--------------------------------------:|
-|:hurr: | | ![](http://i.imgur.com/4TJeqYX.png) |
+|:hurrr: | | ![](http://i.imgur.com/7mjcD1W.png) |
 |:pikahurr: | | ![](http://i.imgur.com/hQKK9zv.png) |
 |:owo: | | ![](http://i.imgur.com/xUVe7gk.png) |
 |:hamster1: | | ![](http://i.imgur.com/6UR1FPB.gif) |
