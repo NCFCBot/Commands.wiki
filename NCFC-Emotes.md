@@ -26,4 +26,4 @@ Emotes - Must be using RCS -> https://rcs.radiant.dj/
 |:wf: | | ![](http://i.imgur.com/WvvMhtO.png) |
 |:eat: | | ![](http://i.imgur.com/RprDWJX.gif) |
 |:yaay: | | ![](http://i.imgur.com/rWZTAd2.gif) |
-
+|:yay: | | ![](http://i.imgur.com/1WEezyV.gif) |
