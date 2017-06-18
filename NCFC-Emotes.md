@@ -19,8 +19,8 @@ Emotes - Must be using RCS -> https://rcs.radiant.dj/
 |:league: | | ![](http://i.imgur.com/5OwqQCZ.png) |
 |:wowarcraft: | | ![](http://i.imgur.com/J7v5sju.png) |
 |:wotanks: | | ![](http://i.imgur.com/KnvZpmr.png) |
-|:ow: | | ![](http://i.imgur.com/XaJ1rZs.png) |
 |:wowarships: | | ![](http://i.imgur.com/NNModZl.png) |
+|:ow: | | ![](http://i.imgur.com/XaJ1rZs.png) |
 |:rs: | | ![](http://i.imgur.com/a07fMc1.png) |
 |:osu: | | ![](http://i.imgur.com/qS0GM3G.png) |
 |:wf: | | ![](http://i.imgur.com/WvvMhtO.png) |
