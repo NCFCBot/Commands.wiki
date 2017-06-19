@@ -1,8 +1,7 @@
 Commands:
 =========
 
-X specifies a number  
-Arguments between ( ) are optional
+Commands for Nightcore Fanclub
 
 User
 -------
