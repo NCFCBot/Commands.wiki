@@ -93,14 +93,6 @@ Co-Host
 |!stats | | Shows the stats of whats on/off |
 
 
-Host
-----
-
-|Command | Arguments |  Description |
-|:------:|:---------:|:--------------------------------------:|
-|!wlshuffle | | Shuffles the waitlist |
-
-
 Super User
 ----
 
