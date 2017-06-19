@@ -4,117 +4,117 @@ Commands:
 X specifies a number  
 Arguments between ( ) are optional
 
-Manager
+User
 -------
 
 |Command | Arguments |  Description |
 |:------:|:---------:|:--------------------------------------:|
-|!afklimit | X | sets the maximum afk time |
-|!botname | (botname) | change the default bot name |
-|!bouncer+ | | toggle bouncer+ |
-|!skippos | X | set the position to which skip and lockskip moves the dj |
-|!clearchat | |clears the chat |
-|!cycle | | toggle DJ cycle |
-|!cycletimer | X | set the maximum DJ cycle time for when cycleguard is enabled |
-|!language | (language) | specify the language you would like the bot to use |
-|!locktimer | X | set the maximum time the waitlist can be locked if lockguard is enabled |
-|!maxlength | X | specify the maximum length a song can be when timeguard is enabled |
-|!logout | | logs out account bot is hosted on |
-|!refresh | | refreshes the browser of whoever runs the bot |
-|!usercmdcd | X | set the cooldown on commands by grey users |
-|!usercommands | | toggle user commands |
-|!voteskip | (X) | when no argument is specified, returns the current voteskip limit, when X is specified, voteskip limit is updated to the new specified limit. |
+|!author | | Tells you who developed the bot |
+|!about | | Gives you information about the bot |
+|!rules | | Links the rules page |
+|!blacklist | | Links the blacklist |
+|!commands | | Links this command page |
+|!emotes | | Links the emote page |
+|!autowoot | | Links MikuPlugin and RCS extensions |
+|!discord | | Links an invite for the NCFC Discord |
+|!cookie | @user | Gives the mentioned user a cookie |
+|!hug | @user | Gives the mentioned user a hug |
+|!flirt | @user | Flirts with the mentioned user |
+|!poke | @user | Pokes the mentioned user |
+|!meow | | Meows |
+|!woof | | Woofs |
+|!rouletteinfo | | Gives information about the roulette |
+|!join | | Joins an open roulette |
+|!leave | | Leaves a roulette you had joined |
+|!lottoinfo | | Gives information about the lotto |
+|!lottojoin | | Joins an open lotto |
+|!lottoleave | | Leaves a lotto you had joined |
+|!bb | | Links Basicbot for plug.dj |
+|!ba | | Explains the Brand Ambassador rank |
+|!dc | | Moves you back to the position you were in before you disconnected |
 
-Bouncer+
+
+Resident DJ
 --------
 
 |Command | Arguments |  Description |
 |:------:|:---------:|:--------------------------------------:|
-|!add | @user | add user to the waitlist |
-|!afkremoval | | toggles the afk check |
-|!autoskip | | skips songs automatically when they're done (use when the circles-bug happens) |
-|!deletechat | @user | delete all the chats by a certain user |
-|!lock | | lock the waitlist |
-|!lockdown | | lock down the room: only staff can chat |
-|!move | @user (X) | moves user to position X on the waitlist, default is position 1 |
-|!remove | @user | remove user from the waitlist |
-|!roulette | | start a roulette |
-|!songstats | | toggle song statistics |
-|!unlock | | unlock the waitlist |
-|!welcome | | toggle the welcome message on user join |
+|!staff | | @mentions the staff |
+|!link | | Sends a link of the current song |
+
 
 Bouncer
 -------
 
 |Command | Arguments |  Description |
 |:------:|:---------:|:--------------------------------------:|
-|!active | (X) | shows how many users chatted in the past X minutes. If no X specified, 60 is set as default |
-|!afkreset | @user | resets the afk time of user |
-|!afktime | @user | shows how long user has been afk |
-|!autodisable | | toggle the autodisable |
-|!ban | @user | bans user for 1 day |
-|!blacklist / !bl | blacklistname | add the song to the specified blacklist |
-|!commanddeletion | | toggles if bot commands gets deleted |
-|!blinfo | | get information required to blacklist a song |
-|!cycleguard | | toggles the cycleguard |
-|!dclookup / !dc | (@user) | do dclookup for user |
-|!eta | (@user) | shows when user will reach the booth |
-|!filter | | toggles the chat filter |
-|!forceskip | | forceskips the current song |
-|!historyskip | | toggles the history skip |
-|!jointime | @user | shows how long the user has been in the room |
-|!kick | (X) | kicks user for X minutes, default is 0.25 minutes (15 seconds) |
-|!kill | | shut down the bot |
-|!lockguard | | toggle the lockguard |
-|!lockskip | (reason) | skips, locks and moves the dj back up (the position can be set with !skippos) |
-|!motd | (X)/(message) | when no argument is specified, returns the Message of the Day, when X is specified, the MotD is given every X songs, when "message" is given, it sets the MotD to message |
-|!mute | @user/(X) | mute user, for X minutes if X is specified, otherwise for an undefined period |
-|!reload | | reload the bot |
-|!restricteta | | toggles the restriction on eta: grey users can use it once an hour |
-|!sessionstats | | display stats for the current session |
-|!skip | (reason) | skips the dj using smartskip. actions such as locking and moving user depends on various factors (the position the dj is moved to can be set with !skippos) |
-|!status | | display the bot's status and some settings |
-|!swap | @user | Swaps your position with the user mentioned.|
-|!timeguard | | toggle the timeguard |
-|!togglebl | | toggle the blacklist |
-|!togglemotd | | toggle the motd |
-|!togglevoteskip | | toggle the voteskip |
-|!unban | @user | unban user |
-|!unmute | @user/all | unmute user |
-|!voteratio | @user | display the vote statistic for a user |
+|!woot | | Woots from the bot account |
+|!meh | | Mehs from the bot account |
+|!mute | (@user) | Mutes the mentioned user |
+|!kick | (@user) | Kicks the mentioned user |
+|!skip | | Skips the current video |
+|!ls | | Lockskips the current video |
+|!move | (@user 1) | Moves the mentioned user to which  |
+|!swap | (@user @user) | Swaps the two positions of the mentioned users |
+|!deletechat | (@user) | Deletes the chat of the mentioned user |
+|!motd | | Displays the message of the day |
+|!whois | (@user) | Provides data about the mentioned user |
+|!reload | | Reloads the bot |
+|!uptime | | Shows the uptime of the bot. |
 
-Resident DJ
+Manager
 -----------
 
 |Command | Arguments |  Description |
 |:------:|:---------:|:--------------------------------------:|
-|!link | | give a link to the current song |
-|!staff | RDJ only command | the bot calls out @staff for all to hear |
+|!clearchat | !cc | Clears the chat |
+|!lock | | Locks the waitlist |
+|!roulette | | Starts a roulette |
+|!lotto | | Starts a lottery |
+|!bl | | Temporarily blacklists a video and sends the link to Discord |
+|!removebl | CID | Removes a video from the temporary blacklist |
+|!lockdown | | Lockdowns the rooms chat |
+|!shutdown | | Kills the bot :c |
+|!sessionstats | | Shows stats about what has happened in the community |
 
 
-User
+Co-Host
 ----
 
 |Command | Arguments |  Description |
 |:------:|:---------:|:--------------------------------------:|
-|!autowoot | | links to PlugCubed, the advised script/plugin to use for autowooting |
-|!ba | | explains the Brand Ambassador rank |
-|!commands | | gives a link to the commands |
-|!cookie | (@user) | give a cookie to user |
-|!hug | (@user) | give a user a hug |
-|!dclookup / !dc | | use dclookup on yourself |
-|!emoji | | a link to a list with emoji's |
-|!eta | | shows how long before you reach the booth |
-|!help | | links to an image to help get people started on plug |
-|!join | | join the roulette if it's up |
-|!leave | | leave the roulette if you joined |
-|!link | | when the user is the DJ, give a link to the current song |
-|!ping | | pong! |
-|!youtube | | links to the room's youtube page (if set in the settings) |
-|!woof | | Bot woofs back at you (or yells at Shado ;D) |
-|!meow | | Bot meows back |
+|!historyskip | | Toggle history skip |
+|!blacklistskip | | Toggle blacklist skip |
+|!maxlengthskip | | Toggle maxlength skip |
+|!toggleroulette | | Toggle auto roulette |
+|!togglemotd | | Toggle the MOTD |
+|!togglewelcome | | Toggle the welcome message |
+|!toggleautojoin | | Toggle the autojoin of the bot |
+|!grab | | Grabs the current video from the bots account |
+|!stats | | Shows the stats of whats on/off |
 
-All commands can use be used as RCS emotes, some may be different names, check RCS field below.
+
+Host
+----
+
+|Command | Arguments |  Description |
+|:------:|:---------:|:--------------------------------------:|
+|!wlshuffle | | Shuffles the waitlist |
+
+
+Super User
+----
+
+|Command | Arguments |  Description |
+|:------:|:---------:|:--------------------------------------:|
+|!kill | | Kills the bot |
+|!changeroom | | Change the room that the bot is in |
+|!setavatar | | Set the avatar of the bot |
+|!wlban | | Waitlist ban a user |
+|!removewlban | | Remove the waitlist ban |
+
+
+All gif commands can use be used as RCS emotes, some may be different names, check RCS field below.
 
 If the RCS field is blank, the name is the same as the command.
 
