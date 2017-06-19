@@ -49,15 +49,15 @@ Bouncer
 |:------:|:---------:|:--------------------------------------:|
 |!woot | | Woots from the bot account |
 |!meh | | Mehs from the bot account |
-|!mute | (@user) | Mutes the mentioned user |
-|!kick | (@user) | Kicks the mentioned user |
+|!mute | @user | Mutes the mentioned user |
+|!kick | @user | Kicks the mentioned user |
 |!skip | | Skips the current video |
 |!ls | | Lockskips the current video |
-|!move | (@user 1) | Moves the mentioned user to which  |
-|!swap | (@user @user) | Swaps the two positions of the mentioned users |
-|!deletechat | (@user) | Deletes the chat of the mentioned user |
+|!move | @user 1 | Moves the mentioned user to which  |
+|!swap | @user @user | Swaps the two positions of the mentioned users |
+|!deletechat | @user | Deletes the chat of the mentioned user |
 |!motd | | Displays the message of the day |
-|!whois | (@user) | Provides data about the mentioned user |
+|!whois | @user | Provides data about the mentioned user |
 |!reload | | Reloads the bot |
 |!uptime | | Shows the uptime of the bot. |
 
