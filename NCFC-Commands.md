@@ -1,7 +1,7 @@
 Commands:
 =========
 
-Commands for Nightcore Fanclub
+Commands for BotX in Nightcore Fanclub
 
 User
 -------
