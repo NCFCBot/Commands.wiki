@@ -104,8 +104,6 @@ Super User
 |!kill | | Kills the bot |
 |!changeroom | | Change the room that the bot is in |
 |!setavatar | | Set the avatar of the bot |
-|!wlban | | Waitlist ban a user |
-|!removewlban | | Remove the waitlist ban |
 
 
 All gif commands can use be used as RCS emotes, some may be different names, check RCS field below.
