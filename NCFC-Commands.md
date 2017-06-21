@@ -60,6 +60,9 @@ Bouncer
 |!whois | @user | Provides data about the mentioned user |
 |!reload | | Reloads the bot |
 |!uptime | | Shows the uptime of the bot. |
+|!bl | | Temporarily blacklists a video and sends the link to Discord |
+|!removebl | CID | Removes a video from the temporary blacklist |
+|!tempblacklist | CID | Temporarily blacklists a video using the CID |
 
 Manager
 -----------
@@ -70,8 +73,8 @@ Manager
 |!lock | | Locks the waitlist |
 |!roulette | | Starts a roulette |
 |!lotto | | Starts a lottery |
-|!bl | | Temporarily blacklists a video and sends the link to Discord |
-|!removebl | CID | Removes a video from the temporary blacklist |
+|!wlban | @user | Bans the mentioned user from joining the waitlist |
+|!removewlban | ID | Removes the ID from the waitlist ban list |
 |!lockdown | | Lockdowns the rooms chat |
 |!shutdown | | Kills the bot :c |
 |!sessionstats | | Shows stats about what has happened in the community |
