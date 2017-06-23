@@ -41,6 +41,7 @@ Resident DJ
 |:------:|:---------:|:--------------------------------------:|
 |!staff | | @mentions the staff |
 |!link | | Sends a link of the current song |
+|!kms | | Who knows |
 
 
 Bouncer
