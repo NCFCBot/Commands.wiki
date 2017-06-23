@@ -65,6 +65,8 @@ Bouncer
 |!bl | | Temporarily blacklists a video and sends the link to Discord |
 |!removebl | CID | Removes a video from the temporary blacklist |
 |!tempblacklist | CID | Temporarily blacklists a video using the CID |
+|!sessionstats | | Shows stats about what has happened in the community |
+|!english | @user | Asks the mentioned user to speak English |
 
 Manager
 -----------
@@ -79,7 +81,6 @@ Manager
 |!removewlban | ID | Removes the ID from the waitlist ban list |
 |!lockdown | | Lockdowns the rooms chat |
 |!shutdown | | Kills the bot :c |
-|!sessionstats | | Shows stats about what has happened in the community |
 
 
 Co-Host
@@ -106,7 +107,7 @@ Super User
 |!kill | | Kills the bot |
 |!changeroom | | Change the room that the bot is in |
 |!setavatar | | Set the avatar of the bot |
-
+|!tratior | @user | Sends the bot to another community to mark someone as a traitor |
 
 All gif commands can use be used as RCS emotes, some may be different names, check RCS field below.
 
