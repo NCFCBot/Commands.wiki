@@ -31,6 +31,7 @@ User
 |!bb | | Links Basicbot for plug.dj |
 |!ba | | Explains the Brand Ambassador rank |
 |!dc | | Moves you back to the position you were in before you disconnected |
+|!eta | | Gives you an estimated time you have to wait in the waitlist |
 
 
 Resident DJ
