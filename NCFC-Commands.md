@@ -82,13 +82,6 @@ Manager
 |!removewlban | ID | Removes the ID from the waitlist ban list |
 |!lockdown | | Lockdowns the rooms chat |
 |!shutdown | | Kills the bot :c |
-
-
-Co-Host
-----
-
-|Command | Arguments |  Description |
-|:------:|:---------:|:--------------------------------------:|
 |!historyskip | | Toggle history skip |
 |!blacklistskip | | Toggle blacklist skip |
 |!maxlengthskip | | Toggle maxlength skip |
@@ -96,6 +89,13 @@ Co-Host
 |!togglemotd | | Toggle the MOTD |
 |!togglewelcome | | Toggle the welcome message |
 |!toggleautojoin | | Toggle the autojoin of the bot |
+
+
+Co-Host
+----
+
+|Command | Arguments |  Description |
+|:------:|:---------:|:--------------------------------------:|
 |!grab | | Grabs the current video from the bots account |
 |!stats | | Shows the stats of whats on/off |
 
