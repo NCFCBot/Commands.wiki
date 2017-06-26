@@ -34,6 +34,17 @@ User
 |!eta | | Gives you an estimated time you have to wait in the waitlist |
 |!luck | | Moves you to a random spot in the waitlist |
 
+Coin Shop
+--------
+
+|Command | Cost |  Description |
+|:------:|:---------:|:--------------------------------------:|
+|!luck | 25 | Moves you to a random spot in the waitlist |
+|!buymove1 | 15 | Moves you up one spot in the waitlist |
+|!buymove3 | 50 | Moves you up three spots in the waitlist |
+|!buypos1 | 100 | Moves you straight to number one in the waitlist |
+|!buylotto | 75 | Starts a public lottery |
+|!buyrdj | 500 | Gives you RDJ |
 
 Resident DJ
 --------
@@ -43,7 +54,6 @@ Resident DJ
 |!staff | | @mentions the staff |
 |!link | | Sends a link of the current song |
 |!kms | | Who knows |
-
 
 Bouncer
 -------
