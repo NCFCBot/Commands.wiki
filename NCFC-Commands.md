@@ -40,11 +40,11 @@ Coin Shop
 
 |Command | Cost |  Description |
 |:------:|:---------:|:--------------------------------------:|
-|!luck | 25 | Moves you to a random spot in the waitlist |
 |!buymove1 | 15 | Moves you up one spot in the waitlist |
+|!luck | 25 | Moves you to a random spot in the waitlist |
 |!buymove3 | 50 | Moves you up three spots in the waitlist |
-|!buypos1 | 100 | Moves you straight to number one in the waitlist |
 |!buylotto | 75 | Starts a public lottery |
+|!buypos1 | 100 | Moves you straight to number one in the waitlist |
 |!buyhost | ∞ | Gives you Host |
 
 Resident DJ
