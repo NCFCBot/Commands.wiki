@@ -45,7 +45,7 @@ Coin Shop
 |!buymove3 | 50 | Moves you up three spots in the waitlist |
 |!buypos1 | 100 | Moves you straight to number one in the waitlist |
 |!buylotto | 75 | Starts a public lottery |
-|!buyrdj | ∞ | Gives you RDJ |
+|!buyhost | ∞ | Gives you Host |
 
 Resident DJ
 --------
