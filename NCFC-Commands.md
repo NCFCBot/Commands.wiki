@@ -270,4 +270,5 @@ Images
 |!lightsout | | ![](http://i.imgur.com/V4qbHq9.jpg) |
 |!hotpotato | | ![](http://i.imgur.com/gFI7DVG.gif) |
 |!stahp | | ![](http://i.imgur.com/jDTPput.gif) |
+|!sorry | | ![](http://i.imgur.com/qU2WBNH.gif) |
 | | | ![]() |
