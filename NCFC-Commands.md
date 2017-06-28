@@ -125,7 +125,7 @@ Super User
 |!kill | | Kills the bot |
 |!changeroom | | Change the room that the bot is in |
 |!setavatar | | Set the avatar of the bot |
-|!tratior | @user | Sends the bot to another community to mark someone as a traitor |
+|!traitor | @user | Sends the bot to another community to mark someone as a traitor |
 
 All gif commands can use be used as RCS emotes, some may be different names, check RCS field below.
 
