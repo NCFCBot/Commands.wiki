@@ -34,14 +34,20 @@ User
 |!eta | | Gives you an estimated time you have to wait in the waitlist |
 |!money | | Shows how many coins you have |
 |!coininfo | | Gives a brief description about coins |
+|!giftcoin | @user | Gifts the mentioned user 20 of your coins |
+
+
 
 Coin Shop
 --------
 
 |Command | Cost |  Description |
 |:------:|:---------:|:--------------------------------------:|
+|!coinjoin | 5 | Joins a coin roulette |
+|!coinleave | | Leaves a coin roulette and refunds your coins |
 |!buymove1 | 15 | Moves you up one spot in the waitlist |
 |!luck | 25 | Moves you to a random spot in the waitlist |
+|!buycoinlotto | 35 | Starts a coin lotto |
 |!buymove3 | 50 | Moves you up three spots in the waitlist |
 |!buylotto | 75 | Starts a public lottery |
 |!buypos1 | 100 | Moves you straight to number one in the waitlist |
