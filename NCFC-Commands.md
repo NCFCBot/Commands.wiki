@@ -271,4 +271,7 @@ Images
 |!hotpotato | | ![](http://i.imgur.com/gFI7DVG.gif) |
 |!stahp | | ![](http://i.imgur.com/jDTPput.gif) |
 |!sorry | | ![](http://i.imgur.com/qU2WBNH.gif) |
+|!hmm | | ![](http://i.imgur.com/eCMKMTG.gif) |
+|!cheering | | ![](http://i.imgur.com/S1EHQhP.gif) |
+|!rude | | ![](http://i.imgur.com/L08twQZ.jpg) |
 | | | ![]() |
