@@ -274,4 +274,5 @@ Images
 |!hmm | | ![](http://i.imgur.com/eCMKMTG.gif) |
 |!cheering | | ![](http://i.imgur.com/S1EHQhP.gif) |
 |!rude | | ![](http://i.imgur.com/L08twQZ.jpg) |
+|!afkeat | | ![](http://i.imgur.com/gjNhe66.jpg) |
 | | | ![]() |
