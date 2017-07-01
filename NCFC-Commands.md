@@ -43,8 +43,9 @@ Coin Shop
 
 |Command | Cost |  Description |
 |:------:|:---------:|:--------------------------------------:|
-|!coinjoin | 5 | Joins a coin roulette |
 |!coinleave | | Leaves a coin roulette and refunds your coins |
+|!coinjoin | 5 | Joins a coin roulette |
+|!buyhug | 10 | Buys one moment of compassion from the bot |
 |!buymove1 | 15 | Moves you up one spot in the waitlist |
 |!luck | 25 | Moves you to a random spot in the waitlist |
 |!buycoinlotto | 35 | Starts a coin lotto |
