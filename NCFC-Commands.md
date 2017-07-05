@@ -276,4 +276,7 @@ Images
 |!cheering | | ![](http://i.imgur.com/S1EHQhP.gif) |
 |!rude | | ![](http://i.imgur.com/L08twQZ.jpg) |
 |!afkeat | | ![](http://i.imgur.com/gjNhe66.jpg) |
+|!kanna | | ![](http://i.imgur.com/nADEpYD.gif) |
+|!hyped | | ![](http://i.imgur.com/ww8PooI.gif) |
+|!no_awoo | | ![](http://i.imgur.com/A6d55dW.png) |
 | | | ![]() |
