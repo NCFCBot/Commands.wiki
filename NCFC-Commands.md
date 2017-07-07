@@ -154,7 +154,6 @@ Images
 |!fairylaw | | ![](http://i.imgur.com/HgRlL7O.gif) |
 |!trap | | ![](http://i.imgur.com/eWdYeYw.gif) |
 |!wb | | ![](http://i.imgur.com/llVlEcI.gif) |
-|!gn | | ![](http://i.imgur.com/xthao9n.gif) |
 |!no | | ![](http://i.imgur.com/LMvpzy2.gif) |
 |!nope | | ![](http://i.imgur.com/Ju3fB9Q.jpg) |
 |!nope2 | | ![](http://i.imgur.com/zdeCAO2.gif) |
