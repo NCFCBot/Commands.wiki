@@ -32,7 +32,7 @@ User
 |!ba | | Explains the Brand Ambassador rank |
 |!dc | | Moves you back to the position you were in before you disconnected |
 |!eta | | Gives you an estimated time you have to wait in the waitlist |
-|!bal !balance | | Shows how many coins you have |
+|!bal | | Shows how many coins you have |
 |!coininfo | | Gives a brief description about coins |
 |!giftcoin | @user | Gifts the mentioned user 20 of your coins |
 
