@@ -83,7 +83,7 @@ Bouncer
 |!uptime | | Shows the uptime of the bot. |
 |!bl | | Permanently blacklists a video and sends the information to Discord |
 |!removebl | CID | Removes a video from the temporary blacklist |
-|!tempblacklist | CID | Temporarily blacklists a video using the CID |
+|!blid | CID | Blacklists a video using the CID |
 |!sessionstats | | Shows stats about what has happened in the community |
 |!english | @user | Asks the mentioned user to speak English |
 
