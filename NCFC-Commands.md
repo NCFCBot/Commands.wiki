@@ -86,6 +86,8 @@ Bouncer
 |!blid | CID | Blacklists a video using the CID |
 |!sessionstats | | Shows stats about what has happened in the community |
 |!english | @user | Asks the mentioned user to speak English |
+|!tskip | !ts | Skips and blacklists then songs then permanently bans the user |
+
 
 Manager
 -----------
