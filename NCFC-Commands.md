@@ -35,8 +35,9 @@ User
 |!bal | | Shows how many coins you have |
 |!coininfo | | Gives a brief description about coins |
 |!giftcoin | @user | Gifts the mentioned user 20 of your coins |
-
-
+|!staff | | @mentions the staff |
+|!cat | | Posts a random picture of a cat |
+|!dog | | Posts a random picture of a dog |
 
 Coin Shop
 --------
@@ -59,7 +60,6 @@ Resident DJ
 
 |Command | Arguments |  Description |
 |:------:|:---------:|:--------------------------------------:|
-|!staff | | @mentions the staff |
 |!link | | Sends a link of the current song |
 |!kms | | Who knows |
 
@@ -82,11 +82,7 @@ Bouncer
 |!reload | | Reloads the bot |
 |!uptime | | Shows the uptime of the bot. |
 |!bl | | Permanently blacklists a video and sends the information to Discord |
-|!removebl | CID | Removes a video from the temporary blacklist |
-|!blid | CID | Blacklists a video using the CID |
-|!sessionstats | | Shows stats about what has happened in the community |
 |!english | @user | Asks the mentioned user to speak English |
-|!tskip | !ts | Skips and blacklists then songs then permanently bans the user |
 
 
 Manager
@@ -99,15 +95,15 @@ Manager
 |!roulette | | Starts a roulette |
 |!lotto | | Starts a lottery |
 |!lockdown | | Lockdowns the rooms chat |
-|!shutdown | | Kills the bot :c |
-|!historyskip | | Toggle history skip |
-|!blacklistskip | | Toggle blacklist skip |
-|!maxlengthskip | | Toggle maxlength skip |
-|!toggleroulette | | Toggle auto roulette |
-|!togglemotd | | Toggle the MOTD |
-|!togglewelcome | | Toggle the welcome message |
-|!toggleautojoin | | Toggle the autojoin of the bot |
-
+|!toggle history | | Toggle history skip |
+|!toggle backlist | | Toggle blacklist skip |
+|!toggle maxlength | | Toggle maxlength skip |
+|!toggle roulette | | Toggle auto roulette |
+|!toggle motd | | Toggle the MOTD |
+|!toggle welcome | | Toggle the welcome message |
+|!toggle autojoin | | Toggle the autojoin of the bot |
+|!tskip | !ts | Skips and blacklists then songs then permanently bans the user |
+|!blid | CID | Blacklists a video using the CID |
 
 Co-Host
 ----
