@@ -62,6 +62,7 @@ Resident DJ
 |:------:|:---------:|:--------------------------------------:|
 |!link | | Sends a link of the current song |
 |!kms | | Who knows |
+|!afk | Reason | Displays your reason for being afk when you are mentioned |
 
 Bouncer
 -------
