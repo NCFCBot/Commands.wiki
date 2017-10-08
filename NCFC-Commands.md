@@ -38,6 +38,9 @@ User
 |!staff | | @mentions the staff |
 |!cat | | Posts a random picture of a cat |
 |!dog | | Posts a random picture of a dog |
+|!sitemod | | Gives a brief description of the Site Mod role. |
+|!addition | | Add two numbers together. |
+|!subtraction | | Subtract two numbers from eachother. |
 
 Coin Shop
 --------
@@ -124,6 +127,9 @@ Super User
 |!changeroom | | Change the room that the bot is in |
 |!setavatar | | Set the avatar of the bot |
 |!traitor | community slug @user | Sends the bot to another community to mark someone as a traitor |
+|!superuser | | Sets the mentioned user as a super user |
+|!removesuperuser | | Removes the mentioned user as a super user |
+|!rps | | Play Rock, Paper, Scissors with the bot. |
 
 All gif commands can use be used as RCS emotes, some may be different names, check RCS field below.
 
