@@ -41,6 +41,9 @@ User
 |!sitemod | | Gives a brief description of the Site Mod role. |
 |!addition | | Add two numbers together. |
 |!subtraction | | Subtract two numbers from eachother. |
+|!giftpos | @user | Will give the users command to the mentioned user if accepted. |
+|!giftaccept | | Accepts a !giftpos |
+|!giftdeny | | Declines a !giftpos |
 
 Coin Shop
 --------
@@ -64,7 +67,6 @@ Resident DJ
 |Command | Arguments |  Description |
 |:------:|:---------:|:--------------------------------------:|
 |!link | | Sends a link of the current song |
-|!kms | | Who knows |
 |!afk | Reason | Displays your reason for being afk when you are mentioned |
 
 Bouncer
@@ -87,6 +89,7 @@ Bouncer
 |!uptime | | Shows the uptime of the bot. |
 |!bl | | Permanently blacklists a video and sends the information to Discord |
 |!english | @user | Asks the mentioned user to speak English |
+|!warn | @user | Will mention @staff when the warned users is in position 1 |
 
 
 Manager
