@@ -68,14 +68,15 @@ Resident DJ
 |:------:|:---------:|:--------------------------------------:|
 |!link | | Sends a link of the current song |
 |!afk | Reason | Displays your reason for being afk when you are mentioned |
+|!woot | | Woots from the bot account |
+|!meh | | Mehs from the bot account |
+|!ping | | Pong! |
 
 Bouncer
 -------
 
 |Command | Arguments |  Description |
 |:------:|:---------:|:--------------------------------------:|
-|!woot | | Woots from the bot account |
-|!meh | | Mehs from the bot account |
 |!mute | @user | Mutes the mentioned user |
 |!kick | @user | Kicks the mentioned user |
 |!skip | | Skips the current video |
@@ -90,6 +91,10 @@ Bouncer
 |!bl | | Permanently blacklists a video and sends the information to Discord |
 |!english | @user | Asks the mentioned user to speak English |
 |!warn | @user | Will mention @staff when the warned users is in position 1 |
+|!tc | @user | Checks the possibility of a user being a troll. |
+|!hourban | @user | Bans the mentioned user for a hour. |
+|!dayban | @user | Bans the mentioned user for a day. |
+
 
 
 Manager
@@ -111,6 +116,10 @@ Manager
 |!toggle autojoin | | Toggle the autojoin of the bot |
 |!tskip | !ts | Skips and blacklists then songs then permanently bans the user |
 |!blid | CID | Blacklists a video using the CID |
+|!addstaff | @user | Adds a user to the bot so they are able to use Bouncer+ commands |
+|!removestaff | @user | Removes a user from the bots permissions. |
+|!ban | @user | Bans the mentioned user forever. |
+
 
 Co-Host
 ----
