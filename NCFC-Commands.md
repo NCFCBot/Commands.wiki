@@ -44,6 +44,7 @@ User
 |!giftpos | @user | Will give the users command to the mentioned user if accepted. |
 |!giftaccept | | Accepts a !giftpos |
 |!giftdeny | | Declines a !giftpos |
+|!jointime | | Tells you how long you have been connected for. |
 
 Coin Shop
 --------
@@ -94,7 +95,7 @@ Bouncer
 |!tc | @user | Checks the possibility of a user being a troll. |
 |!hourban | @user | Bans the mentioned user for a hour. |
 |!dayban | @user | Bans the mentioned user for a day. |
-
+|!autojoin | # | Sets the bots autojoin to a certain number. |
 
 
 Manager
@@ -116,9 +117,8 @@ Manager
 |!toggle autojoin | | Toggle the autojoin of the bot |
 |!tskip | !ts | Skips and blacklists then songs then permanently bans the user |
 |!blid | CID | Blacklists a video using the CID |
-|!addstaff | @user | Adds a user to the bot so they are able to use Bouncer+ commands |
-|!removestaff | @user | Removes a user from the bots permissions. |
 |!ban | @user | Bans the mentioned user forever. |
+|!role {role} | @user | Sets the users role to the mentioned role. residentdj, bouncer |
 
 
 Co-Host
