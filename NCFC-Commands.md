@@ -106,21 +106,22 @@ Manager
 |:------:|:---------:|:--------------------------------------:|
 |!clearchat | !cc | Clears the chat |
 |!lock | | Locks the waitlist |
-|!roulette | | Starts a roulette |
+|!roulette | run, time, toggle, help | Adjusts the setting for roulette. |
 |!lotto | | Starts a lottery |
-|!lockdown | | Lockdowns the rooms chat |
 |!toggle history | | Toggle history skip |
 |!toggle backlist | | Toggle blacklist skip |
 |!toggle maxlength | | Toggle maxlength skip |
-|!toggle roulette | | Toggle auto roulette |
 |!toggle motd | | Toggle the MOTD |
 |!toggle welcome | | Toggle the welcome message |
 |!toggle autojoin | | Toggle the autojoin of the bot |
-|!tskip | !ts | Skips and blacklists then songs then permanently bans the user |
-|!blid | CID | Blacklists a video using the CID |
+|!manualbl| CID | Blacklists a video using the CID |
 |!ban | @user | Bans the mentioned user forever. |
 |!role {role} | @user | Sets the users role to the mentioned role. residentdj, bouncer |
 |!removebl | CID | Removes a song from the blacklist. |
+|!voteskip | toggle, number, help | Adjusts the settings for vote skip. |
+|!maxlength | toggle, number, help | Adjusts the settings for the max length. |
+|!autojoin | toggle, number | Adjusts the settings for auto join. |
+
 
 Co-Host
 ----
