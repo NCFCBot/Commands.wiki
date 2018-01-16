@@ -79,24 +79,23 @@ Bouncer
 
 |Command | Arguments |  Description |
 |:------:|:---------:|:--------------------------------------:|
-|!mute | @user | Mutes the mentioned user |
-|!kick | @user | Kicks the mentioned user |
-|!skip | | Skips the current video |
-|!ls | | Lockskips the current video |
-|!move | @user 1 | Moves the mentioned user to which  |
-|!swap | @user @user | Swaps the two positions of the mentioned users |
-|!deletechat | @user | Deletes the chat of the mentioned user |
-|!motd | | Displays the message of the day |
-|!whois | @user | Provides data about the mentioned user |
-|!reload | | Reloads the bot |
+|!mute | @user | Mutes the mentioned user. |
+|!kick | @user | Kicks the mentioned user. |
+|!skip | | Skips the current video. |
+|!ls | | Lockskips the current video. |
+|!move | @user 1 | Moves the mentioned user to which.  |
+|!swap | @user @user | Swaps the two positions of the mentioned users. |
+|!deletechat | @user | Deletes the chat of the mentioned user. |
+|!motd | | Displays the message of the day. |
+|!whois | @user | Provides data about the mentioned user. |
+|!reload | | Reloads the bot. |
 |!uptime | | Shows the uptime of the bot. |
-|!bl | | Permanently blacklists a video and sends the information to Discord |
-|!english | @user | Asks the mentioned user to speak English |
+|!bl | reason | Permanently blacklists the current video. |
+|!english | @user | Asks the mentioned user to speak English. |
 |!warn | @user | Will mention @staff when the warned users is in position 1 |
 |!tc | @user | Checks the possibility of a user being a troll. |
 |!hourban | @user | Bans the mentioned user for a hour. |
 |!dayban | @user | Bans the mentioned user for a day. |
-|!autojoin | # | Sets the bots autojoin to a certain number. |
 
 
 Manager
