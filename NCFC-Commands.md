@@ -34,7 +34,7 @@ User
 |!eta | | Gives you an estimated time you have to wait in the waitlist |
 |!bal | | Shows how many coins you have |
 |!coininfo | | Gives a brief description about coins |
-|!giftcoin | @user | Gifts the mentioned user 20 of your coins |
+|!giftcoins | @user <amount> | Gifts the mentioned user an amount of your coins |
 |!staff | | @mentions the staff |
 |!cat | | Posts a random picture of a cat |
 |!dog | | Posts a random picture of a dog |
@@ -119,7 +119,7 @@ Manager
 |!blid | CID | Blacklists a video using the CID |
 |!ban | @user | Bans the mentioned user forever. |
 |!role {role} | @user | Sets the users role to the mentioned role. residentdj, bouncer |
-
+|!removebl | CID | Removes a song from the blacklist. |
 
 Co-Host
 ----
