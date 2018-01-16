@@ -45,6 +45,7 @@ User
 |!giftaccept | | Accepts a !giftpos |
 |!giftdeny | | Declines a !giftpos |
 |!jointime | | Tells you how long you have been connected for. |
+|!check | CID | Tells you if the content ID is currently on the blacklist. |
 
 Coin Shop
 --------
