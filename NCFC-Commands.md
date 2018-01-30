@@ -46,6 +46,8 @@ User
 |!giftdeny | | Declines a !giftpos |
 |!jointime | | Tells you how long you have been connected for. |
 |!check | CID | Tells you if the content ID is currently on the blacklist. |
+|!rcs | | Links the RCS extension. |
+|!miku | | Links the MikuPlugin extension. |
 
 Coin Shop
 --------
@@ -298,4 +300,5 @@ Images
 |!adminabuse | :admin_abuse: | ![](https://i.imgur.com/twCYuZe.gif) |
 |!adminabuse2 | :admin_abuse2: | ![](https://i.imgur.com/TaZL3jP.gif) |
 |!adminabuse3 |:admin_abuse3: | ![](https://i.imgur.com/9u8up3z.gif) |
+|!naruto | | ![](https://i.imgur.com/v8bVghj.png) |
 | | | ![]() |
