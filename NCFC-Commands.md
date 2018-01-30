@@ -14,7 +14,6 @@ User
 |!blacklist | | Links the blacklist |
 |!commands | | Links this command page |
 |!emotes | | Links the emote page |
-|!autowoot | | Links MikuPlugin and RCS extensions |
 |!discord | | Links an invite for the NCFC Discord |
 |!cookie | @user | Gives the mentioned user a cookie |
 |!hug | @user | Gives the mentioned user a hug |
@@ -39,8 +38,6 @@ User
 |!cat | | Posts a random picture of a cat |
 |!dog | | Posts a random picture of a dog |
 |!sitemod | | Gives a brief description of the Site Mod role. |
-|!addition | | Add two numbers together. |
-|!subtraction | | Subtract two numbers from eachother. |
 |!giftpos | @user | Will give the users command to the mentioned user if accepted. |
 |!giftaccept | | Accepts a !giftpos |
 |!giftdeny | | Declines a !giftpos |
